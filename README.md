@@ -1,5 +1,7 @@
 [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/incR)](https://cran.r-project.org/package=incR)
-[![CRAN_Download_Badge](http://cranlogs.r-pkg.org/badges/grand-total/incR)](https://cran.r-project.org/package=incR)
+[![](https://cranlogs.r-pkg.org/badges/grand-total/incR)](https://cran.r-project.org/package=incR)
+[![](https://cranlogs.r-pkg.org/badges/last-year/incR)](https://cran.r-project.org/package=incR)
+
 
 
 # incR: R package for the analysis of avian incubation
@@ -16,13 +18,13 @@ contact to implement your recommendations.
 
 # Latest news
 
-Version 2.0.0 has been released. A new version of 'incRscan' ('incRscan_v2') has been created to process every day with information 
-(unlike the original 'incRscan') applying a fixed temperature threshold to detect on/off-bouts. Also, the code in
-'incRenv' has been revisited and the function is now a lot faster.
+Version 2.1.1 is available on CRAN. Please, check [NEWS](https://github.com/PabloCapilla/incR/blob/master/NEWS.md) document for the latest updates.
+
+Development version available on GitHub 2.1.1.9000 (September 2025).
 
 
 ## Citation
 Please, if you use `incR` cite it as:
 
-Capilla-Lasheras, Pablo (2020). incR: a new R package to analyse incubation behaviour. 
+Capilla-Lasheras, Pablo (2018). incR: a new R package to analyse incubation behaviour. 
 Journal of Avian Biology 49:e01710. https://doi.org/10.1111/jav.01710
